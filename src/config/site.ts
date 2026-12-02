@@ -72,10 +72,12 @@ export const site = {
     illustrativeApr: 14.9,
     minPrice: 1500,
     maxPrice: 30000,
-    priceStep: 250,
+    /** Amount each +/- button press moves the price by. */
+    priceStep: 500,
     defaultPrice: 8000,
     defaultDeposit: 500,
-    depositStep: 100,
+    /** Amount each +/- button press moves the deposit by. */
+    depositStep: 250,
     terms: [12, 24, 36, 48, 60],
     defaultTerm: 48,
     /**

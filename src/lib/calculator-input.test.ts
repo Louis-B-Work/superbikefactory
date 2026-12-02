@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { validateCalculatorAmount } from "./calculator-input";
+import { stepAmount, validateCalculatorAmount } from "./calculator-input";
 
 describe("validateCalculatorAmount", () => {
   it("accepts whole pounds and inclusive bounds", () => {
@@ -23,5 +23,18 @@ describe("validateCalculatorAmount", () => {
     expect(validateCalculatorAmount("30001", 1500, 30000)).toContain("£30,000");
     expect(validateCalculatorAmount("-1", 0, 7000)).not.toBeNull();
     expect(validateCalculatorAmount("7001", 0, 7000)).not.toBeNull();
+  });
+});
+
+describe("stepAmount", () => {
+  it("moves by the step in either direction", () => {
+    expect(stepAmount(8000, 500, 1500, 30000)).toBe(8500);
+    expect(stepAmount(8000, -500, 1500, 30000)).toBe(7500);
+  });
+
+  it("stops at the limits", () => {
+    expect(stepAmount(1700, -500, 1500, 30000)).toBe(1500);
+    expect(stepAmount(29900, 500, 1500, 30000)).toBe(30000);
+    expect(stepAmount(0, -100, 0, 7000)).toBe(0);
   });
 });

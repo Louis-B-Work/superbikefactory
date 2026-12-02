@@ -8,3 +8,8 @@ export function validateCalculatorAmount(text: string, min: number, max: number)
   }
   return null;
 }
+
+/** Moves an amount by `delta` for the +/- buttons, never past the allowed range. */
+export function stepAmount(value: number, delta: number, min: number, max: number): number {
+  return Math.min(Math.max(value + delta, min), max);
+}
