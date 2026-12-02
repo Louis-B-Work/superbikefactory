@@ -133,7 +133,7 @@ function AmountInput({
             value={text}
             aria-invalid={!!error}
             aria-describedby={error ? `${id}-error` : `${id}-hint`}
-            className="min-h-12 min-w-0 flex-1 bg-transparent py-3 text-xl font-bold text-theme-ink"
+            className="min-h-12 w-0 min-w-0 flex-1 bg-transparent py-3 text-xl font-bold text-theme-ink"
             onChange={(event) => {
               const next = event.target.value;
               const invalid = validateCalculatorAmount(next, min, max) !== null;
@@ -198,8 +198,8 @@ export function FinanceCalculator({
           your selected term; it does not calculate PCP or an optional final payment.
         </p>
       )}
-      <div className={cn("grid overflow-hidden rounded-2xl border border-theme-line bg-theme-card", !stacked && "lg:grid-cols-5")}>
-        <div className={cn("space-y-8 p-6 sm:p-10", !stacked && "lg:col-span-3", stacked && "lg:p-8")}>
+      <div className={cn("grid grid-cols-[minmax(0,1fr)] overflow-hidden rounded-2xl border border-theme-line bg-theme-card", !stacked && "lg:grid-cols-5")}>
+        <div className={cn("min-w-0 space-y-8 p-6 sm:p-10", !stacked && "lg:col-span-3", stacked && "lg:p-8")}>
           <AmountInput
             id={`${id}-price`}
             label="Bike price"
