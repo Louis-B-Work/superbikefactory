@@ -228,7 +228,7 @@ export function FinanceCalculator({
 
           <fieldset>
             <legend className="mb-3 text-sm font-semibold text-theme-body/70">Term</legend>
-            <div className="grid grid-cols-5 gap-2">
+            <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
               {cfg.terms.map((t) => (
                 <label key={t} className="cursor-pointer">
                   <input
@@ -239,7 +239,7 @@ export function FinanceCalculator({
                     onChange={() => setTerm(t)}
                     className="peer sr-only"
                   />
-                  <span className="flex min-h-11 items-center justify-center rounded-full border border-theme-control-line py-2 text-center text-sm font-semibold text-theme-muted-60 transition peer-checked:border-theme-ink peer-checked:text-theme-ink peer-focus-visible:ring-3 peer-focus-visible:ring-brand-yellow hover:border-theme-ink/40">
+                  <span className="flex min-h-12 items-center justify-center whitespace-nowrap rounded-xl border border-theme-control-line px-1 py-2 text-center text-sm font-semibold text-theme-muted-60 transition peer-checked:border-theme-ink peer-checked:bg-brand-yellow peer-checked:text-theme-ink peer-checked:ring-1 peer-checked:ring-theme-ink peer-focus-visible:ring-3 peer-focus-visible:ring-brand-yellow hover:border-theme-ink/40">
                     {t / 12} yr{t > 12 ? "s" : ""}
                   </span>
                 </label>
