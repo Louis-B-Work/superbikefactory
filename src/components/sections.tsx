@@ -14,6 +14,7 @@ import {
   UsersIcon,
 } from "./icons";
 import { QuoteCta } from "./QuoteCta";
+import { RiskStatement } from "./RiskStatement";
 import { Reveal } from "./Reveal";
 import { TrustpilotLink } from "./TrustpilotAttribution";
 import { WhySuperCarousel } from "./WhySuperCarousel";
@@ -30,6 +31,7 @@ export function FullBleedHero({
   size = "short",
   align = "left",
   points,
+  riskStatement = false,
   children,
 }: {
   title: ReactNode;
@@ -46,6 +48,8 @@ export function FullBleedHero({
   size?: "tall" | "short";
   align?: "left" | "center";
   points?: string[];
+  /** Show the risk wording under the buttons. Set on any hero that has a quote button. */
+  riskStatement?: boolean;
   children?: ReactNode;
 }) {
   const centred = align === "center";
@@ -141,6 +145,12 @@ export function FullBleedHero({
             >
               {children}
             </div>
+          )}
+          {riskStatement && (
+            <RiskStatement
+              onDark
+              className={cn("animate-hero-in mt-5 max-w-md [animation-delay:640ms]", centred && "mx-auto")}
+            />
           )}
         </div>
       </Container>
@@ -342,6 +352,7 @@ export function CtaBand({
           <QuoteCta className="mt-9">
             {site.primaryCta.label} <ArrowRightIcon className="h-4 w-4" />
           </QuoteCta>
+          <RiskStatement onDark className="mt-4 max-w-md" />
         </div>
       </Container>
     </section>

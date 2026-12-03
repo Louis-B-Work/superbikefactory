@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ContactForm } from "@/components/ContactForm";
 import { ArrowRightIcon, ClockIcon, MailIcon, PhoneIcon } from "@/components/icons";
 import { QuoteCta } from "@/components/QuoteCta";
+import { RiskStatement } from "@/components/RiskStatement";
 import { CtaBand } from "@/components/sections";
 import { UtilityHero } from "@/components/UtilityHero";
 import { buttonClass, Section } from "@/components/ui";
@@ -121,6 +122,7 @@ export default function ContactPage() {
                   <QuoteCta className="mt-4">
                     Get my quote <ArrowRightIcon className="h-4 w-4" />
                   </QuoteCta>
+                  <RiskStatement className="mt-3" />
                 </div>
               </div>
             )}

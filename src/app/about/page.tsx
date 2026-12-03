@@ -44,6 +44,7 @@ export default function AboutPage() {
         image="/images/hero-about-cruiser.jpg"
         imageAlt="Detail of a black cruiser motorbike with chrome engine and exhaust"
         objectPosition="65% center"
+        riskStatement
       >
         <QuoteCta>
           Get a quote <ArrowRightIcon className="h-4 w-4" />

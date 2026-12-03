@@ -36,6 +36,7 @@ export default function BikeFinancePage() {
         image="/images/hero-finance.jpg"
         imageAlt="Black and orange electric motorbike parked against a dark tiled wall"
         objectPosition="72% center"
+        riskStatement
       >
         <QuoteCta>
           Get a quote <ArrowRightIcon className="h-4 w-4" />

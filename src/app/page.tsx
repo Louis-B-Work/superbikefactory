@@ -29,6 +29,7 @@ export default function Home() {
         video="/videos/hero-home.mp4"
         videoPortrait="/videos/hero-home-portrait.mp4"
         align="center"
+        riskStatement
       >
         <QuoteCta>
           Get my quote <ArrowRightIcon className="h-4 w-4" />

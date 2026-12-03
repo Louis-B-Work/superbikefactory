@@ -5,6 +5,7 @@ import { financeTypes } from "@/content/finance";
 import { financeTypeIcons } from "./financeTypeIcons";
 import { ArrowLeftIcon, ArrowRightIcon, CheckIcon, KeyIcon } from "./icons";
 import { QuoteCta } from "./QuoteCta";
+import { RiskStatement } from "./RiskStatement";
 import { TextLink, cn } from "./ui";
 
 type Path = { d: string; active: boolean };
@@ -275,7 +276,8 @@ export function FinanceFinder() {
               </QuoteCta>
               <TextLink href="/bike-finance#finance-types">Compare all options</TextLink>
             </div>
-            <p className="mt-6 text-xs leading-relaxed text-theme-muted-50">
+            <RiskStatement className="mt-5" />
+            <p className="mt-3 text-xs leading-relaxed text-theme-muted-50">
               A guide only. Our team will talk you through what suits your circumstances before you apply.
             </p>
           </article>

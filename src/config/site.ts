@@ -59,6 +59,16 @@ export const site = {
     fcaFrn: "[PLACEHOLDER: 000000]",
     brokerStatement:
       "[PLACEHOLDER: SuperBike Factory Ltd] is authorised and regulated by the Financial Conduct Authority (FRN [PLACEHOLDER: 000000]). We are a credit broker, not a lender. We work with a select panel of lenders and may receive a commission or fee from them for introducing you. This will not affect the amount you pay. Finance is subject to status and affordability; terms and conditions apply. Applicants must be 18+ and UK residents.",
+    /**
+     * Risk wording shown with every "Get a quote" button (see RiskStatement).
+     * [PLACEHOLDER] Replace every bracketed figure with the approved text from Risk.
+     */
+    riskStatement: {
+      short: "Rates from [PLACEHOLDER: 0.0]% APR. Representative [PLACEHOLDER: 0.0]% APR.",
+      representativeExample:
+        "Rates from [PLACEHOLDER: 0.0]% APR. Representative Example: Borrow £[PLACEHOLDER: 0,000] over [PLACEHOLDER: 0] years with a £[PLACEHOLDER: 0] deposit. Representative [PLACEHOLDER: 0.0]% APR fixed rate. Monthly payment: £[PLACEHOLDER: 000.00]. Option to purchase fee £[PLACEHOLDER: 00] payable. Total cost of credit: £[PLACEHOLDER: 0,000.00]. Total amount repayable: £[PLACEHOLDER: 00,000.00].",
+      status: "Credit is subject to status.",
+    },
     representativeExample: {
       // [PLACEHOLDER] Illustrative figures only – replace with an approved lender representative example.
       apr: 14.9,

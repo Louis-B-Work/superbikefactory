@@ -6,6 +6,7 @@ import { calculateRepayment, formatGBP } from "@/lib/finance";
 import { stepAmount, validateCalculatorAmount } from "@/lib/calculator-input";
 import { ArrowRightIcon } from "./icons";
 import { QuoteCta } from "./QuoteCta";
+import { RiskStatement } from "./RiskStatement";
 import { cn } from "./ui";
 
 const cfg = site.calculator;
@@ -289,9 +290,12 @@ export function FinanceCalculator({
             )}
           </div>
           {!invalid && (
-            <QuoteCta className="w-full">
-              Get my quote <ArrowRightIcon className="h-4 w-4" />
-            </QuoteCta>
+            <div>
+              <QuoteCta className="w-full">
+                Get my quote <ArrowRightIcon className="h-4 w-4" />
+              </QuoteCta>
+              <RiskStatement className="mt-3 text-center" />
+            </div>
           )}
         </div>
       </div>
@@ -300,6 +304,7 @@ export function FinanceCalculator({
         you&apos;re offered depends on your circumstances and may differ. Total payable includes your deposit. Finance
         is subject to status and affordability.
       </p>
+      <RiskStatement variant="full" className="mt-4" />
     </div>
   );
 }
