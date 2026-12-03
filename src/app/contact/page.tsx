@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactForm } from "@/components/ContactForm";
-import { ArrowRightIcon, ClockIcon, MailIcon, PhoneIcon } from "@/components/icons";
+import { ArrowRightIcon, ClockIcon, PhoneIcon } from "@/components/icons";
 import { QuoteCta } from "@/components/QuoteCta";
 import { RiskStatement } from "@/components/RiskStatement";
 import { CtaBand } from "@/components/sections";
@@ -16,17 +16,14 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  const { phone, email, hours, formEndpoint } = site.contact;
-  const { companyName, companyNumber, registeredAddress, fcaFrn } = site.compliance;
+  const { phone, hours, formEndpoint } = site.contact;
+  const { companyName, tradingName, companyNumber, registeredAddress, fcaFrn } = site.compliance;
   const phoneHref = `tel:${phone.replace(/[^\d+]/g, "")}`;
-  const emailHref = `mailto:${email}`;
   // The message form only appears once there's somewhere to send it; until then, visitors are given a phone number and email.
   const formLive = Boolean(formEndpoint);
 
   const details = [
     { icon: PhoneIcon, label: "Call us", value: phone, href: phoneHref },
-    { icon: MailIcon, label: "Email us", value: email, href: emailHref },
-    { icon: ClockIcon, label: "Opening hours", value: hours },
   ];
 
   const detailCards = (
@@ -48,6 +45,22 @@ export default function ContactPage() {
           </div>
         </li>
       ))}
+      <li className="flex items-start gap-4 rounded-2xl border border-theme-line bg-theme-card p-5">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-theme-soft text-theme-ink">
+          <ClockIcon className="h-5 w-5" strokeWidth={1.5} />
+        </span>
+        <div className="min-w-0 flex-1">
+          <p className="text-sm font-semibold text-theme-muted-60">Opening hours</p>
+          <dl className="mt-1 space-y-0.5 text-sm text-theme-ink">
+            {hours.map((h) => (
+              <div key={h.days} className="flex justify-between gap-4">
+                <dt>{h.days}</dt>
+                <dd className="shrink-0 font-semibold">{h.time}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </li>
     </ul>
   );
 
@@ -85,7 +98,7 @@ export default function ContactPage() {
             </div>
 
             <div className="rounded-2xl bg-theme-soft p-5 text-sm leading-relaxed wrap-anywhere text-theme-body/70">
-              <p className="font-semibold text-theme-ink">{companyName}</p>
+              <p className="font-semibold text-theme-ink">{tradingName} is a trading name of {companyName}.</p>
               <p className="mt-1">Company number {companyNumber}.</p>
               <p>Registered office: {registeredAddress}</p>
               <p>FCA firm reference number: {fcaFrn}</p>
@@ -98,19 +111,16 @@ export default function ContactPage() {
             ) : (
               <div className="rounded-2xl border border-theme-line bg-theme-card p-6 sm:p-8">
                 <span aria-hidden className="block h-1 w-12 rounded-full bg-brand-yellow" />
-                <h2 className="mt-5 text-2xl font-bold text-theme-ink">Call or email us</h2>
+                <h2 className="mt-5 text-2xl font-bold text-theme-ink">Call us</h2>
                 <p className="mt-2 leading-relaxed text-theme-body/70">
-                  Speak to our team about motorbike finance, or send us an email and we&apos;ll come back to you.
+                  Speak to our team about motorbike finance. We&apos;re open seven days a week.
                 </p>
 
                 <div className="mt-6">{detailCards}</div>
 
-                <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                  <a href={phoneHref} className={buttonClass("primary", "sm:flex-1")}>
+                <div className="mt-6">
+                  <a href={phoneHref} className={buttonClass("primary", "w-full sm:w-auto")}>
                     <PhoneIcon className="h-4 w-4" /> Call us
-                  </a>
-                  <a href={emailHref} className={buttonClass("secondary", "sm:flex-1")}>
-                    <MailIcon className="h-4 w-4" /> Email us
                   </a>
                 </div>
 

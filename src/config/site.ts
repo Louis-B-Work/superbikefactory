@@ -39,9 +39,16 @@ export const site = {
   },
 
   contact: {
-    phone: "[PLACEHOLDER: 0000 000 0000]",
-    email: "[PLACEHOLDER: finance@superbikefactory.co.uk]",
-    hours: "[PLACEHOLDER: Mon–Fri 9am–6pm, Sat 9am–5pm]",
+    phone: "0333 247 1247",
+    /** Opening hours, as shown in the footer and on the contact page. Same as Car Finance 247. */
+    hours: [
+      { days: "Monday – Thursday", time: "9am – 7pm" },
+      { days: "Friday", time: "9am – 7pm" },
+      { days: "Saturday", time: "9am – 6pm" },
+      { days: "Sunday", time: "10am – 6pm" },
+    ],
+    /** One-line version for tight spaces. */
+    hoursSummary: "Mon – Fri 9am – 7pm · Sat 9am – 6pm · Sun 10am – 6pm",
     /** Contact form submissions are POSTed here as JSON. While empty, the form just shows its confirmation. [PLACEHOLDER] */
     formEndpoint: "" as string,
   },
@@ -53,28 +60,39 @@ export const site = {
   ],
 
   compliance: {
-    companyName: "[PLACEHOLDER: SuperBike Factory Ltd]",
-    companyNumber: "[PLACEHOLDER: 00000000]",
-    registeredAddress: "[PLACEHOLDER: Registered office address]",
-    fcaFrn: "[PLACEHOLDER: 000000]",
-    brokerStatement:
-      "[PLACEHOLDER: SuperBike Factory Ltd] is authorised and regulated by the Financial Conduct Authority (FRN [PLACEHOLDER: 000000]). We are a credit broker, not a lender. We work with a select panel of lenders and may receive a commission or fee from them for introducing you. This will not affect the amount you pay. Finance is subject to status and affordability; terms and conditions apply. Applicants must be 18+ and UK residents.",
+    companyName: "Car Finance 247 Limited",
+    tradingName: "SuperBike Factory",
+    companyNumber: "06035525",
+    registeredAddress: "Universal Square, Devonshire Street North, Manchester, M12 6JH",
+    fcaFrn: "653019",
+    icoNumber: "Z1897658",
+    /** Footer legal paragraphs, in order. The last paragraph links to the cookie policy (see Footer). */
+    footerParagraphs: [
+      "SuperBike Factory is a trading name of Car Finance 247 Limited.",
+      "Registered office: Universal Square, Devonshire Street North, Manchester, M12 6JH. Registered in England. (Registration Number 06035525).",
+      "Car Finance 247 Limited is authorised and regulated by the Financial Conduct Authority for insurance distribution and credit broking (Firm Reference Number: 653019). Car Finance 247 Limited is registered with the ICO (Registration Number Z1897658).",
+      "Finance is subject to status and is only available to UK residents aged 18 and over. Written quotations are available on request.",
+    ],
     /**
      * Risk wording shown with every "Get a quote" button (see RiskStatement).
-     * [PLACEHOLDER] Replace every bracketed figure with the approved text from Risk.
+     * [PLACEHOLDER] Figures supplied by Risk are car-based and will change for bikes.
      */
     riskStatement: {
-      short: "Rates from [PLACEHOLDER: 0.0]% APR. Representative [PLACEHOLDER: 0.0]% APR.",
+      short: "Representative 19.5% APR.",
+      brokerLine: "SuperBike Factory is a trading name of Car Finance 247 Limited, a credit broker, not a lender.",
       representativeExample:
-        "Rates from [PLACEHOLDER: 0.0]% APR. Representative Example: Borrow £[PLACEHOLDER: 0,000] over [PLACEHOLDER: 0] years with a £[PLACEHOLDER: 0] deposit. Representative [PLACEHOLDER: 0.0]% APR fixed rate. Monthly payment: £[PLACEHOLDER: 000.00]. Option to purchase fee £[PLACEHOLDER: 00] payable. Total cost of credit: £[PLACEHOLDER: 0,000.00]. Total amount repayable: £[PLACEHOLDER: 00,000.00].",
-      status: "Credit is subject to status.",
+        "Rates from 8.9% APR. Representative Example: Borrow £12,000 over 5 years with a £0 deposit. Representative 19.5% APR fixed rate. Monthly payment: £304.38. Option to purchase fee £10 payable. Total cost of credit: £6,272.80. Total amount repayable: £18,272.80.",
     },
+    /** Same example, as figures for the Bike Finance page card. [PLACEHOLDER] Car-based; update for bikes. */
     representativeExample: {
-      // [PLACEHOLDER] Illustrative figures only – replace with an approved lender representative example.
-      apr: 14.9,
-      amountOfCredit: 8000,
-      termMonths: 48,
+      apr: 19.5,
+      amountOfCredit: 12000,
+      termMonths: 60,
       deposit: 0,
+      monthlyPayment: "£304.38",
+      optionFee: "£10",
+      totalCostOfCredit: "£6,272.80",
+      totalRepayable: "£18,272.80",
     },
   },
 

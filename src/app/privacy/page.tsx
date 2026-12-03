@@ -22,8 +22,7 @@ export default function PrivacyPage() {
       </p>
       <h2>Your rights</h2>
       <p>
-        You have rights under UK GDPR, including the right to access, correct or delete your data. Contact us at{" "}
-        {site.contact.email}.
+        You have rights under UK GDPR, including the right to access, correct or delete your data. Call us on {site.contact.phone}.
       </p>
     </LegalPage>
   );

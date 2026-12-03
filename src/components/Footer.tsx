@@ -37,25 +37,31 @@ export function Footer() {
           <h2 className="mb-4 font-semibold text-theme-ink">Contact</h2>
           <ul className="space-y-2.5 wrap-anywhere">
             <li>{contact.phone}</li>
-            <li>{contact.email}</li>
-            <li>{contact.hours}</li>
+            <li>
+              <ul className="space-y-0.5">
+                {contact.hours.map((h) => (
+                  <li key={h.days} className="flex justify-between gap-4">
+                    <span>{h.days}</span>
+                    <span className="shrink-0">{h.time}</span>
+                  </li>
+                ))}
+              </ul>
+            </li>
           </ul>
         </div>
       </Container>
 
       <Container className="space-y-4 border-t border-theme-line py-8 text-xs leading-relaxed text-theme-muted-55">
-        <p>{compliance.brokerStatement}</p>
+        {compliance.footerParagraphs.map((p) => (
+          <p key={p}>{p}</p>
+        ))}
         <p>
-          {compliance.companyName} is registered in England and Wales, company number {compliance.companyNumber}.
-          Registered office: {compliance.registeredAddress}. You can check our details on the{" "}
-          <a
-            href="https://register.fca.org.uk/"
-            className="inline-block py-1 underline hover:text-theme-ink"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            FCA Register
-          </a>
+          This site uses cookies so that we can provide you with the best user experience. By continuing to use the
+          site you are consenting for cookies to be used. Further information on cookies and how you can disable them
+          is available on our{" "}
+          <Link href="/cookies" className="inline-block py-1 underline hover:text-theme-ink">
+            cookie policy
+          </Link>
           .
         </p>
         <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center sm:justify-between">

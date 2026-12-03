@@ -2,7 +2,7 @@
 
 import { createContext, useCallback, useContext, useRef, type ReactNode } from "react";
 import { site } from "@/config/site";
-import { CloseIcon, MailIcon, PhoneIcon } from "./icons";
+import { CloseIcon, PhoneIcon } from "./icons";
 import { buttonClass, type ButtonVariant } from "./ui";
 
 const QuoteNoticeContext = createContext<() => void>(() => {});
@@ -51,10 +51,6 @@ export function QuoteNoticeProvider({ children }: { children: ReactNode }) {
             <li className="flex items-center gap-3 text-theme-ink">
               <PhoneIcon className="h-4 w-4 shrink-0 text-theme-muted-50" />
               {site.contact.phone}
-            </li>
-            <li className="flex items-center gap-3 text-theme-ink wrap-anywhere">
-              <MailIcon className="h-4 w-4 shrink-0 text-theme-muted-50" />
-              {site.contact.email}
             </li>
           </ul>
 

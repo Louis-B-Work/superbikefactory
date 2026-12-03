@@ -287,7 +287,7 @@ export function FaqSection({
   items?: Faq[];
   title?: string;
 }) {
-  const { phone, hours } = site.contact;
+  const { phone } = site.contact;
   return (
     <Section id="faqs" className="border-t border-theme-line">
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
@@ -305,7 +305,7 @@ export function FaqSection({
               >
                 {phone}
               </a>
-              <p className="mt-1 text-sm text-theme-muted-55">{hours}</p>
+              <p className="mt-1 text-sm text-theme-muted-55">{site.contact.hoursSummary}</p>
             </div>
           </div>
         </div>

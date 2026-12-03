@@ -3,7 +3,7 @@ import { cn } from "./ui";
 
 /**
  * Regulatory risk wording that sits with a "Get a quote" button.
- * All figures and the company name are placeholders in site config until Risk supply the approved text.
+ * Wording lives in site config (supplied by Risk; figures are car-based and will change for bikes).
  *
  * - `short`: the line under a quote button.
  * - `full`: the full representative example, used below the calculator.
@@ -17,8 +17,8 @@ export function RiskStatement({
   onDark?: boolean;
   className?: string;
 }) {
-  const { riskStatement, companyName } = site.compliance;
-  const brokerLine = `${companyName} is a credit broker, not a lender.`;
+  const { riskStatement } = site.compliance;
+  const brokerLine = riskStatement.brokerLine;
 
   return (
     <p
@@ -36,8 +36,6 @@ export function RiskStatement({
       ) : (
         <>
           {riskStatement.representativeExample} {brokerLine}
-          <br />
-          {riskStatement.status}
         </>
       )}
     </p>

@@ -13,7 +13,7 @@ export default function ComplaintsPage() {
       </p>
       <h2>How to complain</h2>
       <p>
-        Email {site.contact.email} or call {site.contact.phone}. We&apos;ll acknowledge your complaint promptly and aim to
+        Call us on {site.contact.phone}. We&apos;ll acknowledge your complaint promptly and aim to
         resolve it within 8 weeks.
       </p>
       <h2>Financial Ombudsman Service</h2>

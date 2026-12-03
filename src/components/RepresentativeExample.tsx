@@ -1,23 +1,18 @@
 import { site } from "@/config/site";
-import { calculateRepayment, formatGBP } from "@/lib/finance";
+import { formatGBP } from "@/lib/finance";
 
-/** FCA-style representative example. Figures come from site config and are placeholders. */
+/** FCA-style representative example. Figures come from site config (supplied by Risk; car-based for now). */
 export function RepresentativeExample({ className }: { className?: string }) {
   const ex = site.compliance.representativeExample;
-  const { monthlyPayment, totalPayable, totalInterest } = calculateRepayment({
-    principal: ex.amountOfCredit,
-    apr: ex.apr,
-    termMonths: ex.termMonths,
-  });
-
   const rows: Array<[string, string]> = [
     ["Amount of credit", formatGBP(ex.amountOfCredit)],
     ["Deposit", formatGBP(ex.deposit)],
     ["Duration of agreement", `${ex.termMonths} months`],
-    ["Monthly repayments", `${ex.termMonths} × ${formatGBP(monthlyPayment)}`],
+    ["Monthly payment", ex.monthlyPayment],
     ["Interest rate (fixed)", `${ex.apr}% APR`],
-    ["Total charge for credit", formatGBP(totalInterest)],
-    ["Total amount payable", formatGBP(totalPayable + ex.deposit)],
+    ["Option to purchase fee", ex.optionFee],
+    ["Total cost of credit", ex.totalCostOfCredit],
+    ["Total amount repayable", ex.totalRepayable],
   ];
 
   return (
@@ -35,8 +30,7 @@ export function RepresentativeExample({ className }: { className?: string }) {
           ))}
         </dl>
         <p className="mt-5 text-xs text-theme-muted-50">
-          [PLACEHOLDER] Illustrative figures only. Replace with an approved representative example from the lending
-          panel before launch.
+          Rates from 8.9% APR. {site.compliance.riskStatement.brokerLine}
         </p>
       </div>
     </div>
