@@ -146,7 +146,7 @@ export function HomeStatement() {
   return (
     <Statement
       segments={[
-        { text: "We believe bikes are for everyone,", style: "serif", breakAfter: true },
+        { text: "We believe bikes are for everyone,", style: "serif" },
         {
           text: "and paying for them should be simple, fair and affordable. For years, riders trusted us to find their next bike. Now, we compare options from our panel of lenders to find finance that fits",
         },
