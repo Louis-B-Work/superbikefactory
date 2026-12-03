@@ -205,7 +205,7 @@ export function FinanceTypes({ detailed = false }: { detailed?: boolean }) {
         title="Find the finance that fits"
         intro="A quick guide to the most popular options. Our team can dive into the details so you can make an informed decision."
       />
-      <ul className="mx-auto grid max-w-4xl gap-5 sm:grid-cols-2">
+      <ul className="mx-auto grid max-w-6xl gap-5 sm:grid-cols-2 lg:gap-8">
         {financeTypes.map((t, i) => (
           <li key={t.short}>
             <Reveal delay={i * 90} className="h-full">
