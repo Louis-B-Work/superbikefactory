@@ -12,7 +12,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://superbikefactory.co.uk",
   tagline: "Superbike. Super Finance.",
   description:
-    "Motorbike finance made simple. Compare deals from our panel of lenders, whatever your credit history, and get on the road sooner with SuperBike Factory.",
+    "Motorbike finance for riders ready to hit the road. We compare options from our panel of lenders to find finance that fits your budget and circumstances.",
 
   // Home is reached via the logo, so it isn't listed here.
   nav: [

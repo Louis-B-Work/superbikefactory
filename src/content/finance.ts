@@ -4,39 +4,49 @@ export interface Faq {
   link?: { label: string; href: string };
 }
 
+/** Bike finance page FAQs (also the default set for any FAQ section). */
 export const faqs: Faq[] = [
   {
     q: "Can I get motorbike finance with bad credit?",
-    a: "Often, yes. We work with a panel of lenders, some of whom specialise in helping people with less-than-perfect credit. Every application is assessed on your individual circumstances, affordability and credit history.",
+    a: "Yes, you could. We work with a panel of lenders, and some specialise in helping people with less-than-perfect credit. Every application is assessed based on your individual circumstances, affordability and credit history. Credit is subject to status and eligibility.",
     link: { label: "Bad credit motorbike finance", href: "/bad-credit-finance" },
   },
   {
     q: "Will getting a quote affect my credit score?",
-    a: "No. Getting a quote and checking your eligibility uses a soft search, which lenders can't see and which won't affect your credit score. A hard search only happens if you choose to go ahead with a full application.",
+    a: "No. Your quote starts with a soft search, which doesn't affect your credit score. If you proceed, a hard search will be conducted, which may impact your credit score.",
   },
   {
     q: "Do I need a deposit?",
-    a: "Not always. Many of our lenders offer no-deposit motorbike finance. Putting down a deposit lowers the amount you borrow, so your monthly repayments and the total interest will usually be lower.",
+    a: "Not always. Several lenders offer no deposit motorbike finance. Putting down a deposit lowers the amount you borrow, so your monthly repayments and total interest paid can be lower too.",
   },
   {
     q: "Can I buy a bike from any dealer?",
-    a: "In most cases, yes. Finance can be used for new and used bikes from reputable UK dealers. Some lenders will also consider private sales. Our team will confirm what's possible when we go through your options.",
-  },
-  {
-    q: "How long can I spread the cost over?",
-    a: "Finance agreements typically run from 12 to 60 months. A longer term means lower monthly payments, but you'll usually pay more interest overall.",
-  },
-  {
-    q: "Who can apply?",
-    a: "You need to be at least 18, a UK resident, and have a regular income from employment, self-employment or a pension. You'll also need to hold the right licence for the bike you plan to ride.",
+    a: "In most cases, yes. The lenders on our panel can finance used bikes from reputable UK dealers. Our team will confirm what's possible when we take you through your options.",
   },
   {
     q: "Are you a lender?",
     a: "No. SuperBike Factory is a credit broker, not a lender. We introduce you to lenders on our panel who may be able to offer you finance. We may receive a commission from the lender for this introduction, and it won't affect the amount you pay.",
   },
+];
+
+/** Home page FAQs. */
+export const homeFaqs: Faq[] = [
   {
-    q: "Can I settle my finance early?",
-    a: "Yes. You have the right to settle your agreement early at any time, and you may get a rebate on the interest. Your lender can give you a settlement figure.",
+    q: "Can I get motorbike finance with bad credit?",
+    a: "Yes, you could. We work with a panel of lenders, some of whom specialise in helping people with less-than-perfect credit. Every application is assessed on your individual circumstances, affordability and credit history.",
+    link: { label: "Bad credit motorbike finance", href: "/bad-credit-finance" },
+  },
+  {
+    q: "Will getting a quote affect my credit score?",
+    a: "No. Getting a quote and checking your eligibility uses a soft search, which lenders can't see and which won't affect your credit score. If you proceed, a hard search will be conducted which may impact your credit score.",
+  },
+  {
+    q: "Do I need a deposit?",
+    a: "Not always. Many of our lenders offer no deposit motorbike finance. Putting down a deposit reduces the amount you borrow, so your monthly repayments and the total interest will usually be lower.",
+  },
+  {
+    q: "Can I buy a bike from any dealer?",
+    a: "In most cases, yes. The lenders on our panel can finance used bikes from reputable UK dealers. Our team will confirm what's possible when we take you through your options.",
   },
 ];
 
@@ -44,6 +54,8 @@ export interface FinanceType {
   name: string;
   short: "HP" | "PCP";
   summary: string;
+  /** Wording for the home page finance finder, where it differs from the guide. */
+  finderSummary?: string;
   bestFor: string;
   /** How a rider would describe this need, used as an answer in the finance finder. */
   goal: string;
@@ -56,7 +68,9 @@ export const financeTypes: FinanceType[] = [
     name: "Hire Purchase",
     short: "HP",
     summary:
-      "Spread the full cost of your bike over fixed monthly payments. When the last payment is made, the bike is yours.",
+      "Split the cost of your bike into fixed monthly payments. When the last payment is made (plus any admin fees), the bike is all yours.",
+    finderSummary:
+      "Split the full cost of your bike into fixed monthly payments. When the last payment is made (plus any admin fees), the bike is yours.",
     bestFor: "Owning your bike",
     goal: "Owning the bike at the end",
     goalHint: "Pay it off and it's yours",
@@ -71,7 +85,9 @@ export const financeTypes: FinanceType[] = [
     name: "Personal Contract Purchase",
     short: "PCP",
     summary:
-      "Lower monthly payments, with an optional final 'balloon' payment. At the end you can pay it and keep the bike, hand the bike back, or part-exchange it.",
+      "Split the cost of your bike into lower monthly payments plus an optional final 'balloon' payment. At the end of the agreement, you can pay the balloon to keep the bike, hand it back, or use any positive equity in a part-exchange.",
+    finderSummary:
+      "Lower monthly payments with an optional final 'balloon' payment. At the end you can pay it and keep the bike, hand the bike back, or use any positive equity in part-exchange.",
     bestFor: "Lower monthly payments",
     goal: "The lowest monthly payments",
     goalHint: "Keep more of your money each month",
@@ -87,24 +103,19 @@ export const financeTypes: FinanceType[] = [
 export interface Step {
   title: string;
   body: string;
-  /** [PLACEHOLDER] Typical timings. Confirm with the partner before launch. */
-  duration: string;
 }
 
 export const steps: Step[] = [
   {
-    title: "Tell us about you",
-    body: "Answer a few quick questions online. Checking your eligibility won't affect your credit score.",
-    duration: "Typically 2 minutes",
+    title: "Get approved",
+    body: "Answer a few quick questions online to get your personalised motorbike finance decision in minutes.",
   },
   {
-    title: "We search our lenders",
-    body: "Our team searches our panel of specialist lenders to find finance that fits your budget and circumstances.",
-    duration: "Often the same day",
+    title: "Choose your bike",
+    body: "Whether you're after a sleek 125cc or a heavyweight 1000cc, find and buy your dream bike from any dealership.",
   },
   {
     title: "Ride away",
-    body: "Choose your deal, pick your bike from a dealer, and get out on the road.",
-    duration: "As soon as you're ready",
+    body: "We sort the paperwork with the dealer and lender. You just turn up and ride away.",
   },
 ];

@@ -11,6 +11,7 @@ import {
 } from "@/components/sections";
 import { TrustpilotAttribution } from "@/components/TrustpilotAttribution";
 import { Gold, TextLink } from "@/components/ui";
+import { homeFaqs } from "@/content/finance";
 
 export default function Home() {
   return (
@@ -22,7 +23,7 @@ export default function Home() {
             Superbike. <Gold>Super Finance.</Gold>
           </>
         }
-        intro="We search our panel of lenders to find a deal that fits your budget, whatever your credit history."
+        intro="Motorbike finance for riders ready to hit the road. With our panel of lenders, we're here to help you kick-start your search for finance and try to find a deal that fits your budget."
         image="/images/hero-home-poster.jpg"
         imageAlt="Motorcyclist riding a winding mountain road at golden hour"
         video="/videos/hero-home.mp4"
@@ -43,7 +44,7 @@ export default function Home() {
       <WhySuper />
       <FinanceTypes />
       <Reviews />
-      <FaqSection limit={4} />
+      <FaqSection items={homeFaqs} />
       <CtaBand />
     </>
   );

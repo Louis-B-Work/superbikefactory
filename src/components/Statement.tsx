@@ -148,9 +148,9 @@ export function HomeStatement() {
       segments={[
         { text: "We believe bikes are for everyone,", style: "serif" },
         {
-          text: "and paying for them should be simple, fair and free of jargon. For years, riders trusted us to find their next bike. Now we search our panel of lenders to find finance that fits you,",
+          text: "and paying for them should be simple, fair and affordable. For years, riders trusted us to find their next bike. Now, we compare options from our panel of lenders to find finance that fits",
         },
-        { text: "whatever your credit history.", style: "mark" },
+        { text: "your unique circumstances.", style: "mark" },
       ]}
     >
       <TextLink href="/about">

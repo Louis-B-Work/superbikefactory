@@ -10,24 +10,24 @@ import { ButtonLink, Container, Gold, Section, SectionHeading, TextLink } from "
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "SuperBike Factory has helped riders across the UK get on two wheels for years. Now we're focused on one thing: finding you the right motorbike finance.",
+    "SuperBike Factory spent years helping thousands of riders across the UK find their next bike. Now, we're building on that knowledge and experience to help you buy it.",
 };
 
 const values = [
   {
     icon: UsersIcon,
-    title: "Riders first",
-    body: "We're bike people. We know what the right bike means, and we want to get you on it.",
+    title: "By bikers, for bikers",
+    body: "We're bike people. We know what finding the right model means and will do everything we can to make it yours.",
   },
   {
     icon: ShieldIcon,
-    title: "Honest & transparent",
-    body: "Clear figures and no hidden fees. We'll explain how your finance works before you commit.",
+    title: "Honest and upfront",
+    body: "Our team are here to answer any questions you might have and talk you through the finance options available before you commit.",
   },
   {
     icon: ScaleIcon,
     title: "Fair for everyone",
-    body: "Your credit history doesn't define you. We look for lenders who see the whole picture.",
+    body: "We know your credit score isn't the whole story. Our panel includes lenders who look at the full picture and consider every application on its own merits.",
   },
 ];
 
@@ -37,10 +37,10 @@ export default function AboutPage() {
       <FullBleedHero
         title={
           <>
-            The name riders trust, <Gold>now in finance</Gold>
+            The name riders trust, <Gold>now finding you finance</Gold>
           </>
         }
-        intro="SuperBike Factory helped thousands of riders across the UK find their next bike. Now we're putting that experience into one thing: helping you pay for it."
+        intro="SuperBike Factory spent years helping thousands of riders across the UK find their next bike. Now, we're building on that knowledge and experience to help you buy it."
         image="/images/hero-about-cruiser.jpg"
         imageAlt="Detail of a black cruiser motorbike with chrome engine and exhaust"
         objectPosition="65% center"
@@ -53,46 +53,45 @@ export default function AboutPage() {
         </TextLink>
       </FullBleedHero>
 
-      <aside aria-label="Help with pre-administration complaints" className="border-y border-brand-yellow/40 bg-brand-yellow/10">
+      <aside aria-label="Help for customers who bought before administration" className="border-y border-brand-yellow/40 bg-brand-yellow/10">
         <Container className="py-4">
           <p className="text-sm leading-relaxed text-theme-body/80">
-            <strong className="text-theme-ink">Bought before administration?</strong>{" "}
-            For help with a complaint relating to that period, email the administrators at{" "}
+            <strong className="text-theme-ink">Bought a bike before 20th July 2026?</strong>{" "}
+            Please send any questions to the administrators at{" "}
             <a href="mailto:SBF@kr8.co.uk" className="font-bold text-theme-ink underline underline-offset-2">
               SBF@kr8.co.uk
             </a>
-            .
           </p>
         </Container>
       </aside>
 
       <EditorialSection
         id="our-story"
-        title={<>Built by bikers.<br /><span className="font-serif font-normal italic">Still here for bikers.</span></>}
+        title={<>Built by bikers,<br /><span className="font-serif font-normal italic">still here for bikers.</span></>}
         image="/images/city-ride.jpg"
         imageAlt="Rider travelling through the city on a black motorbike"
         objectPosition="55% center"
         imageFirst
       >
         <p>
-          For years, SuperBike Factory was one of the UK&apos;s best-known names in used motorbikes. A huge choice
-          of bikes, nationwide delivery and a team who lived and breathed two wheels.
+          SuperBike Factory was one of the UK&apos;s best-known names in the used motorbike industry. Riders came to
+          us for our huge choice, nationwide delivery and team who lived and breathed motorbikes.
         </p>
         <p>
-          We learned that finding the right bike is only half the journey. Paying for it in a way that works for
-          you matters just as much. Now we&apos;re putting that experience into motorbike finance.
+          But finding the right bike is only half the battle. Paying for it with finance that fits your circumstances
+          is just as important.
         </p>
         <p>
-          We no longer sell bikes. We help you explore finance from our panel of lenders, so you can focus on
-          choosing your next ride from a dealer.
+          While we no longer sell bikes, we provide access to a panel of lenders to find an agreement that suits your
+          budget so you can get back in the saddle as soon as possible.
         </p>
         <ButtonLink href="/bike-finance" className="mt-5">
-          Explore bike finance <ArrowRightIcon className="h-4 w-4" />
+          Explore motorbike finance <ArrowRightIcon className="h-4 w-4" />
         </ButtonLink>
       </EditorialSection>
 
       <Section tone="dark" pattern>
-        <SectionHeading title="The things that won't change" intro="A new focus, with the same rider-first approach." />
+        <SectionHeading title="What isn't changing" intro="New focus, same rider-first approach." />
         <ul className="grid gap-5 md:grid-cols-3">
           {values.map(({ icon: Icon, title, body }, i) => (
             <li key={title}>
@@ -112,44 +111,31 @@ export default function AboutPage() {
             <SectionHeading
               align="left"
               title="We're a broker, not a lender"
-              intro="What that means for you, without the jargon."
             />
             <TextLink href="/bike-finance">
-              How bike finance works <ArrowRightIcon className="h-4 w-4" />
+              How motorbike finance works <ArrowRightIcon className="h-4 w-4" />
             </TextLink>
           </div>
           <div className="space-y-8 lg:col-span-7">
             <div className="border-l-2 border-brand-yellow pl-6">
-              <h3 className="text-xl font-bold text-theme-ink">We do the searching</h3>
+              <h3 className="text-xl font-bold text-theme-ink">We find the finance</h3>
               <p className="mt-3 leading-relaxed text-theme-body/70">
-                SuperBike Factory doesn&apos;t lend money. We introduce you to lenders on our panel who may be able
-                to offer you finance. The lender assesses your application and provides the agreement.
+                SuperBike Factory doesn&apos;t lend money. Instead, we introduce you to lenders on our panel who might
+                be able to offer you finance. They assess your application and provide the agreement.
               </p>
             </div>
             <div className="border-l-2 border-brand-yellow pl-6">
               <h3 className="text-xl font-bold text-theme-ink">You make the decision</h3>
               <p className="mt-3 leading-relaxed text-theme-body/70">
-                Take time to understand the monthly repayments, APR and total amount payable before committing.
-                Whether you go ahead is your choice; any offer is subject to status and affordability.
-              </p>
-            </div>
-            <div className="border-l-2 border-brand-yellow pl-6">
-              <h3 className="text-xl font-bold text-theme-ink">Clear about commission</h3>
-              <p className="mt-3 leading-relaxed text-theme-body/70">
-                We may receive a commission from the lender for an introduction. It won&apos;t affect the amount
-                you pay, and we&apos;ll always be upfront about how it works.
+                No pressure. We move at your pace, and our quotes come with no obligation to proceed. Take time to
+                understand the monthly payment amount, APR, and total amount payable before committing.
               </p>
             </div>
           </div>
         </div>
       </Section>
 
-      <CtaBand
-        title="Your next chapter starts here"
-        image="/images/mountain-ride.jpg"
-        objectPosition="60% 65%"
-        mirror={false}
-      />
+      <CtaBand image="/images/mountain-ride.jpg" objectPosition="60% 65%" mirror={false} />
     </>
   );
 }

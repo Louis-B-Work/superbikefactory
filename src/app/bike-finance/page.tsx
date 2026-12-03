@@ -12,15 +12,15 @@ import { financeConsiderations } from "@/content/bikeFinance";
 export const metadata: Metadata = {
   title: "Bike Finance",
   description:
-    "Motorbike finance for new and used bikes: HP and PCP from our panel of lenders. All credit histories considered. Get a quote with no impact on your credit score.",
+    "Cruiser, classic, sports or scooter: we compare options from our panel of lenders to try and find the right motorbike finance for you. Get a quote with no impact on your credit score.",
 };
 
 const eligibility = [
-  "Aged 18 or over",
-  "A UK resident for the last 3 years",
-  "A regular income (employed, self-employed or retired)",
-  "A valid UK licence for the bike you'll ride",
-  "A UK bank account",
+  "Be aged 18 or over",
+  "Be a UK resident for the last 3 years",
+  "Have a regular income (employed, self-employed or retired)",
+  "Have a full UK, EU, International or provisional licence",
+  "Have a UK bank account",
 ];
 
 export default function BikeFinancePage() {
@@ -29,10 +29,10 @@ export default function BikeFinancePage() {
       <FullBleedHero
         title={
           <>
-            Motorbike finance, <Gold>made simple</Gold>
+            Motorbike finance <Gold>made easy</Gold>
           </>
         }
-        intro="New or used, sports or scooter, we'll search our panel of lenders to find finance that fits you. Checking your eligibility won't affect your credit score."
+        intro="Cruiser, classic, sports or scooter. No matter the type of bike you want to buy, we'll compare options from our panel of lenders to try and find the right finance for you."
         image="/images/hero-finance.jpg"
         imageAlt="Black and orange electric motorbike parked against a dark tiled wall"
         objectPosition="72% center"
@@ -46,22 +46,22 @@ export default function BikeFinancePage() {
       </FullBleedHero>
 
       <EditorialSection
-        title={<>More time riding.<br /><span className="font-serif font-normal italic">Less time searching.</span></>}
+        title={<>Swap admin<br /><span className="font-serif font-normal italic">for acceleration</span></>}
         image="/images/city-ride.jpg"
         imageAlt="Motorcyclist riding a black sports bike through the city"
         objectPosition="55% center"
       >
         <p>
-          Your first big bike, a daily commute or a weekend escape. Whatever you ride for, finance can help you
-          spread the cost of a new or used motorbike over monthly repayments.
+          Whether you want a bike to liven up the daily commute or turn heads while touring on the weekends, finance
+          can help you split the cost of a used motorbike into fixed monthly repayments.
         </p>
         <p>
-          We&apos;re a credit broker, not a lender. Instead of approaching lenders one by one, you tell us what you
-          need and we search our panel for options that fit your circumstances.
+          We&apos;re a credit broker, not a lender. That means we do the legwork for you; tell us what you need, and
+          we&apos;ll look to our lending panel to find options that suit your circumstances.
         </p>
         <p>
-          Start with the type of agreement that suits your plans, then work out a budget you&apos;re comfortable with.
-          Any offer is subject to your circumstances and affordability.
+          Choose the type of agreement that ticks all your boxes, then work out a budget you&apos;re comfortable with.
+          Any offer is subject to your unique situation and affordability.
         </p>
         <TextLink href="#finance-types" className="mt-3">
           Explore your options <ArrowRightIcon className="h-4 w-4" />
@@ -74,7 +74,7 @@ export default function BikeFinancePage() {
 
       <Section tone="dark" pattern>
         <SectionHeading
-          title="A good deal goes beyond the monthly payment"
+          title="The right deal is about more than monthly payments"
           intro="Three things to think about before choosing your motorbike finance."
         />
         <ol className="grid gap-5 md:grid-cols-3">
@@ -96,7 +96,7 @@ export default function BikeFinancePage() {
             <SectionHeading
               align="left"
               title="Can I apply?"
-              intro="Most riders can. You'll usually need to be:"
+              intro="Most riders can. You'll usually need to:"
             />
             <ul className="-mt-6 space-y-3">
               {eligibility.map((e) => (
@@ -107,15 +107,15 @@ export default function BikeFinancePage() {
               ))}
             </ul>
             <p className="mt-8 leading-relaxed text-theme-body/70">
-              Had credit problems in the past? Don&apos;t let that put you off. Some of our lenders specialise in
-              helping riders with less-than-perfect credit.
+              Had credit problems in the past? Don&apos;t let that put you off. Some of the lenders on our panel specialise
+              in helping riders with less-than-perfect credit.
             </p>
             <TextLink href="/bad-credit-finance" className="mt-4">
               Bad credit motorbike finance <ArrowRightIcon className="h-4 w-4" />
             </TextLink>
             <p className="mt-6 text-sm leading-relaxed text-theme-muted-60">
-              Individual lenders may have additional requirements. Meeting these criteria doesn&apos;t guarantee
-              approval; finance is subject to status and affordability.
+              Each lender has its own eligibility requirements. Meeting these criteria doesn&apos;t guarantee approval and
+              finance is subject to status and affordability.
             </p>
           </div>
           <RepresentativeExample />

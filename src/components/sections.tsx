@@ -176,7 +176,7 @@ export function WhySuper() {
     <Section tone="dark">
       <SectionHeading
         title="Why so super?"
-        intro="Riders have trusted SuperBike Factory for years. Now we're putting that know-how into finding you the right finance."
+        intro="It's more than a name; it's a way of working that puts your needs first. Because we believe you should never settle for anything less than super."
       />
       <WhySuperCarousel />
     </Section>
@@ -193,7 +193,7 @@ export function FinanceTypes({ detailed = false }: { detailed?: boolean }) {
       <Section id="finance-types" className="overflow-x-clip">
         <SectionHeading
           title="Find the finance that fits"
-          intro="Tell us what matters most and we'll point you to the option that suits you best."
+          intro="Share your priorities and we'll point you to the option that suits you best."
         />
         <FinanceFinder />
       </Section>
@@ -203,7 +203,7 @@ export function FinanceTypes({ detailed = false }: { detailed?: boolean }) {
     <Section id="finance-types">
       <SectionHeading
         title="Find the finance that fits"
-        intro="A quick guide to the main options. Our team can talk you through which suits you best."
+        intro="A quick guide to the most popular options. Our team can dive into the details so you can make an informed decision."
       />
       <ul className="mx-auto grid max-w-4xl gap-5 sm:grid-cols-2">
         {financeTypes.map((t, i) => (
@@ -284,11 +284,11 @@ export function FaqSection({
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5 xl:col-span-4">
           <div className="lg:sticky lg:top-28">
-            <SectionHeading align="left" title={title} intro="Straight answers to the things riders ask us most." />
+            <SectionHeading align="left" title={title} intro="No jargon, just the facts." />
             <div className="-mt-4 border-l-2 border-brand-yellow pl-5">
-              <h3 className="font-bold text-theme-ink">Still got questions?</h3>
+              <h3 className="font-bold text-theme-ink">Need to know more?</h3>
               <p className="mt-1 leading-relaxed text-theme-body/70">
-                Speak to our team. We know bikes as well as we know finance.
+                Speak to our team. Our lid and leathers knowledge is just as good as our finance expertise.
               </p>
               <a
                 href={`tel:${phone.replace(/[^\d+]/g, "")}`}
@@ -310,7 +310,7 @@ export function FaqSection({
 
 export function CtaBand({
   title = "Ready to ride?",
-  body = "Get a no-obligation quote in minutes. It won't affect your credit score.",
+  body = "Applying with us only takes a couple of minutes.",
   image = "/images/cta-ride.jpg",
   objectPosition = "center 60%",
   mirror = true,

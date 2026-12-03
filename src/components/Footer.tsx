@@ -16,7 +16,7 @@ export function Footer() {
             <ThemeLogo className="h-6" />
           </Link>
           <p className="mt-5 max-w-xs leading-relaxed">
-            Motorbike finance from a name riders already know, whatever your credit history.
+            Motorbike finance, but make it super.
           </p>
         </div>
 

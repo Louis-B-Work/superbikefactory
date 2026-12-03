@@ -13,15 +13,15 @@ import { approvalTips, badCreditFaqs, badCreditSteps, creditIssues, lenderChecks
 export const metadata: Metadata = {
   title: "Bad Credit Motorbike Finance",
   description:
-    "Motorbike finance for people with bad credit, CCJs, defaults or a thin credit file. Specialist lenders who look beyond your score. Checking your eligibility won't affect your credit score.",
+    "Less-than-perfect credit? We work with specialist lenders who look beyond your credit score to evaluate your entire situation. Missed payments, defaults and CCJs considered.",
 };
 
 const eligibility = [
-  "Aged 18 or over",
-  "A UK resident",
-  "A regular income (employed, self-employed or retired)",
-  "A valid UK licence for the bike you'll ride",
-  "A UK bank account",
+  "Be aged 18 or over",
+  "Be a UK resident",
+  "Have a regular income (employed, self-employed or retired)",
+  "Have a full UK, EU, International or provisional licence",
+  "Have a UK bank account",
 ];
 
 export default function BadCreditFinancePage() {
@@ -30,14 +30,11 @@ export default function BadCreditFinancePage() {
       <FullBleedHero
         title={
           <>
-            Bad credit? <Gold>You can still ride.</Gold>
+            Bad credit <Gold>motorbike finance</Gold>
           </>
         }
-        intro="A low credit score doesn't have to stop you. We work with specialist lenders who look at your whole situation, not just your credit history."
-        points={[
-          "Missed payments, defaults and CCJs considered",
-          "Checking your eligibility won't affect your score",
-        ]}
+        intro="Less-than-perfect credit? We work with specialist lenders who look beyond your credit score to evaluate your entire situation."
+        points={["Missed payments, defaults and CCJs considered"]}
         image="/images/hero-bad-credit.jpg"
         imageAlt="Rider's view over the handlebars of a motorbike on a tree-lined country road"
         objectPosition="center 65%"
@@ -59,25 +56,29 @@ export default function BadCreditFinancePage() {
             />
             <div className="-mt-6 max-w-2xl space-y-5 text-lg leading-relaxed text-theme-body/70">
               <p>
-                A credit problem can narrow your borrowing options, but your score alone doesn&apos;t tell the whole
-                story. Bad credit motorbike finance describes agreements that may be available to riders whose
-                history makes mainstream borrowing more difficult.
+                Bad credit motorbike finance refers to agreements that could be available to riders who have a
+                less-than-perfect credit history, which may make mainstream borrowing more challenging.
               </p>
               <p>
                 The underlying agreement is still{" "}
                 <TextLink href="/bike-finance">motorbike finance</TextLink>. You borrow towards the cost of a bike
-                and repay under the lender&apos;s terms. What differs is the lender&apos;s approach to your application:
-                some consider a wider picture of your income, commitments and recent financial history.
+                and repay under the lender&apos;s terms. What changes is the lender&apos;s approach to your application:
+                specialists will consider the wider picture including your income, existing debts and recent
+                financial history.
               </p>
               <p>
-                A missed payment and a limited credit file are different situations, and neither should be treated
-                as a guaranteed yes or no. We&apos;re a broker, not a lender; we search our panel, while the lender
-                decides whether it can offer finance that you can afford.
+                We know that your score alone doesn&apos;t tell the whole story. Missed payments, limited credit
+                history, and debt problems in the past are all different situations that deserve to be considered in
+                context.
+              </p>
+              <p>
+                We&apos;re a broker, not a lender; we take your application to our panel of lenders, and they decide
+                whether they can offer you an affordable finance agreement.
               </p>
             </div>
           </div>
           <div className="rounded-2xl border border-theme-line bg-theme-soft p-8 lg:col-span-5">
-            <h3 className="text-lg font-bold text-theme-ink">&ldquo;Bad credit&rdquo; can mean</h3>
+            <h3 className="text-lg font-bold text-theme-ink">&ldquo;Bad credit&rdquo; can mean:</h3>
             <ul className="mt-5 space-y-3">
               {creditIssues.map((issue) => (
                 <li key={issue} className="flex items-start gap-3 text-theme-body/80">
@@ -87,7 +88,7 @@ export default function BadCreditFinancePage() {
               ))}
             </ul>
             <p className="mt-6 border-t border-theme-line pt-5 text-sm text-theme-muted-60">
-              Having one or more of these doesn&apos;t automatically rule you out.
+              If one or more of these apply to you, that doesn&apos;t necessarily mean you won&apos;t be able to find finance.
             </p>
           </div>
         </div>
@@ -109,7 +110,7 @@ export default function BadCreditFinancePage() {
       </Section>
 
       <EditorialSection
-        title={<>The right bike.<br /><span className="font-serif font-normal italic">A realistic budget.</span></>}
+        title={<>The right bike,<br /><span className="font-serif font-normal italic">a realistic budget.</span></>}
         image="/images/hero-about-cruiser.jpg"
         imageAlt="Black cruiser motorbike with chrome details in warm evening light"
         objectPosition="60% center"
@@ -117,16 +118,18 @@ export default function BadCreditFinancePage() {
         imageFirst
       >
         <p>
-          Specialist finance usually comes with a higher interest rate. Before you choose a bike, think about
-          what you can comfortably repay alongside your existing bills and commitments.
+          Specialist bad credit motorbike finance usually comes with a higher interest rate. Before buying a bike,
+          think about what you can comfortably afford to pay each month while keeping up with your existing bills.
         </p>
         <p>
-          A deposit reduces the amount you need to borrow. A longer term may lower the monthly payment, but it
-          usually increases the interest you pay overall. Look at the total cost as well as the monthly figure.
+          You can take steps to make the agreement more affordable. A deposit would reduce the amount you need to
+          borrow. A longer term may lower the monthly payment but usually increases the interest you pay overall.
+          That&apos;s why it&apos;s important to look at the total cost of finance as well as the monthly repayment
+          amount.
         </p>
         <p>
-          Use our calculator as a guide, not an offer. Your actual rate and any finance available will depend on
-          the lender&apos;s assessment of your circumstances and affordability.
+          Our calculator can serve as a guide, not a guarantee. Your eligibility and interest rate will depend on the
+          lender&apos;s independent assessment of your circumstances and affordability.
         </p>
         <TextLink href="#calculator" className="mt-3">
           Work out your budget <ArrowRightIcon className="h-4 w-4" />
@@ -139,7 +142,7 @@ export default function BadCreditFinancePage() {
             <SectionHeading
               align="left"
               title="Who can apply?"
-              intro="Most riders can. You'll usually need to be:"
+              intro="Most riders can. You'll usually need to:"
             />
             <ul className="-mt-6 space-y-3">
               {eligibility.map((e) => (
@@ -178,7 +181,7 @@ export default function BadCreditFinancePage() {
       <Section>
         <SectionHeading
           title="From enquiry to agreement"
-          intro="Understand the checks and decisions involved before you apply."
+          intro="Understand the checks and decisions involved before you hit apply."
         />
         <ol className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {badCreditSteps.map((step, i) => (
@@ -195,8 +198,8 @@ export default function BadCreditFinancePage() {
 
       <Section className="border-t border-theme-line">
         <SectionHeading
-          title="Improve your chances of approval"
-          intro="Practical checks before you apply. None guarantees acceptance, but they can help you prepare a more accurate application."
+          title="Tips to improve your chances of approval"
+          intro="Approval is never guaranteed, but these six simple steps could help:"
         />
         <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {approvalTips.map((tip, i) => (
@@ -212,14 +215,8 @@ export default function BadCreditFinancePage() {
       </Section>
 
       <Reviews />
-      <FaqSection items={badCreditFaqs} title="Bad credit finance FAQs" />
-      <CtaBand
-        title="Ready for a fresh start?"
-        body="See what you could be eligible for in minutes. It won't affect your credit score."
-        image="/images/mountain-ride.jpg"
-        objectPosition="60% 65%"
-        mirror={false}
-      />
+      <FaqSection items={badCreditFaqs} />
+      <CtaBand image="/images/mountain-ride.jpg" objectPosition="60% 65%" mirror={false} />
     </>
   );
 }

@@ -260,7 +260,7 @@ export function FinanceFinder() {
             <p className="mt-2 inline-flex rounded-full bg-brand-yellow/25 px-3 py-1 text-xs font-semibold text-theme-ink">
               Best for: {match.bestFor}
             </p>
-            <p className="mt-5 leading-relaxed text-theme-body/70">{match.summary}</p>
+            <p className="mt-5 leading-relaxed text-theme-body/70">{match.finderSummary ?? match.summary}</p>
             <ul className="mt-6 grid gap-x-6 gap-y-2.5 border-t border-theme-line pt-6 sm:grid-cols-2">
               {match.points.map((p) => (
                 <li key={p} className="flex gap-3 text-sm text-theme-body/80">

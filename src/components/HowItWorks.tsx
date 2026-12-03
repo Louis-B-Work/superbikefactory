@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { steps } from "@/content/finance";
 import { FinanceCalculator } from "./FinanceCalculator";
-import { ClockIcon, FormIcon, KeyIcon, SearchIcon } from "./icons";
+import { FormIcon, KeyIcon, SearchIcon } from "./icons";
 import { Reveal } from "./Reveal";
 import { Section, SectionHeading, cn } from "./ui";
 
@@ -12,7 +12,7 @@ const stepIcons = [FormIcon, SearchIcon, KeyIcon];
 /** "On the road in three steps": the steps as a branch on the left, the payment calculator on the right. */
 export function HowItWorks({
   apr,
-  calculatorNote = "Move the sliders to get an idea of your repayments.",
+  calculatorNote = "Use the + and \u2212 buttons to get an idea of your repayments.",
 }: {
   /** Illustrative APR for the calculator. Defaults to the site-wide figure. */
   apr?: number;
@@ -21,13 +21,13 @@ export function HowItWorks({
   return (
     <Section className="overflow-x-clip border-t border-theme-line">
       <SectionHeading
-        title="On the road in three steps"
-        intro="See what you could pay, then three simple steps get you riding."
+        title="Your route to the road"
+        intro="From finance to full throttle in three simple steps"
       />
       <div className="grid gap-16 lg:grid-cols-2 lg:gap-12 xl:gap-20">
         <StepsBranch />
         <div id="calculator" className="scroll-mt-24">
-          <h3 className="text-xl font-bold text-theme-ink sm:text-2xl">What could you pay each month?</h3>
+          <h3 className="text-xl font-bold text-theme-ink sm:text-2xl">How much could you pay each month?</h3>
           <p className="mt-2 leading-relaxed text-theme-body/70">{calculatorNote}</p>
           <FinanceCalculator apr={apr} stacked className="mt-6" />
         </div>
@@ -129,10 +129,6 @@ function StepsBranch() {
                 <div className="flex items-center justify-between gap-4">
                   <span className="flex h-11 w-11 items-center justify-center rounded-full bg-theme-soft text-theme-ink transition-colors duration-300 group-hover:bg-brand-yellow group-hover:text-brand-navy">
                     <Icon className="h-5.5 w-5.5" strokeWidth={1.5} />
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-theme-muted-55">
-                    <ClockIcon className="h-3.5 w-3.5" />
-                    {step.duration}
                   </span>
                 </div>
                 <h3 className="mt-5 text-xl font-bold text-theme-ink">{step.title}</h3>
