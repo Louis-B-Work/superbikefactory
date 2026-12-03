@@ -26,8 +26,6 @@ export const site = {
 
   trustpilot: {
     url: "https://uk.trustpilot.com/review/superbikefactory.co.uk",
-    rating: 4.6,
-    reviewCount: 19186,
   },
 
   /**

@@ -9,7 +9,6 @@ import {
   Reviews,
   WhySuper,
 } from "@/components/sections";
-import { TrustpilotAttribution } from "@/components/TrustpilotAttribution";
 import { Gold, TextLink } from "@/components/ui";
 import { homeFaqs } from "@/content/finance";
 
@@ -36,7 +35,6 @@ export default function Home() {
         <TextLink href="/calculator" onDark>
           Calculate payments
         </TextLink>
-        <TrustpilotAttribution onDark />
       </FullBleedHero>
 
       <HomeStatement />

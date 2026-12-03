@@ -252,11 +252,10 @@ export function Reviews() {
         </h2>
         <div className="mt-8 rounded-2xl border border-theme-line bg-theme-card px-6 py-10 sm:px-10">
           <p className="text-lg font-semibold text-theme-ink">
-            <Highlight>Trustpilot reviews</Highlight>
+            <Highlight>See what customers say about us</Highlight>
           </p>
           <p className="mx-auto mt-3 max-w-xl leading-relaxed text-theme-body/70">
-            Our official Trustpilot review widget will be connected here. In the meantime, read verified customer
-            feedback on Trustpilot.
+            Verified customer feedback is on Trustpilot.
           </p>
           <TrustpilotAttribution className="mt-5" />
         </div>
