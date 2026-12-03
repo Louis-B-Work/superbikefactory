@@ -59,7 +59,7 @@ export default function ContactPage() {
 
       <Section>
         <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="space-y-5 lg:col-span-5">
+          <div className="min-w-0 space-y-5 lg:col-span-5">
             {formLive && detailCards}
 
             <div className="border-l-2 border-brand-yellow pl-5">
@@ -83,7 +83,7 @@ export default function ContactPage() {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-theme-soft p-5 text-sm leading-relaxed text-theme-body/70">
+            <div className="rounded-2xl bg-theme-soft p-5 text-sm leading-relaxed wrap-anywhere text-theme-body/70">
               <p className="font-semibold text-theme-ink">{companyName}</p>
               <p className="mt-1">Company number {companyNumber}.</p>
               <p>Registered office: {registeredAddress}</p>
@@ -91,7 +91,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="order-first lg:order-none lg:col-span-7">
+          <div className="order-first min-w-0 lg:order-none lg:col-span-7">
             {formLive ? (
               <ContactForm />
             ) : (

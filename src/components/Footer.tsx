@@ -22,10 +22,10 @@ export function Footer() {
 
         <nav aria-label="Footer" className="lg:col-span-3">
           <h2 className="mb-4 font-semibold text-theme-ink">Explore</h2>
-          <ul className="space-y-2.5">
+          <ul className="space-y-0.5">
             {site.nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="link-underline transition-colors duration-300 hover:text-theme-ink">
+                <Link href={item.href} className="link-underline inline-block py-1.5 transition-colors duration-300 hover:text-theme-ink">
                   {item.label}
                 </Link>
               </li>
@@ -50,7 +50,7 @@ export function Footer() {
           Registered office: {compliance.registeredAddress}. You can check our details on the{" "}
           <a
             href="https://register.fca.org.uk/"
-            className="underline hover:text-theme-ink"
+            className="inline-block py-1 underline hover:text-theme-ink"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -62,10 +62,10 @@ export function Footer() {
           <p>
             &copy; {year} {site.name}
           </p>
-          <ul className="flex flex-wrap gap-x-6 gap-y-2">
+          <ul className="flex flex-wrap gap-x-6 gap-y-0">
             {site.legalLinks.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="link-underline transition-colors duration-300 hover:text-theme-ink">
+                <Link href={l.href} className="link-underline inline-block py-1.5 transition-colors duration-300 hover:text-theme-ink">
                   {l.label}
                 </Link>
               </li>

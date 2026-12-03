@@ -18,13 +18,13 @@ export function LegalPage({ title, children }: { title: string; children: ReactN
         </div>
       </Section>
       <section className="border-t border-theme-line bg-theme-soft px-5 py-8 sm:px-8">
-        <nav aria-label="Policies and support" className="mx-auto flex max-w-2xl flex-wrap gap-x-8 gap-y-4">
+        <nav aria-label="Policies and support" className="mx-auto flex max-w-2xl flex-wrap gap-x-8 gap-y-1">
           {site.legalLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               aria-current={link.label.toLowerCase() === title.toLowerCase() ? "page" : undefined}
-              className="link-underline text-sm font-semibold text-theme-ink"
+              className="link-underline inline-block py-1.5 text-sm font-semibold text-theme-ink"
             >
               {link.label}
             </Link>

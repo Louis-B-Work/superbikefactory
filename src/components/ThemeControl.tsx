@@ -51,7 +51,7 @@ export function ThemeControl() {
     <li>
       <button
         type="button"
-        className="link-underline cursor-pointer text-left transition-colors duration-300 hover:text-theme-ink"
+        className="link-underline inline-block cursor-pointer py-1.5 text-left transition-colors duration-300 hover:text-theme-ink"
         aria-label={`Theme: ${labels[preference]}. Switch to ${labels[next]}.`}
         onClick={() => {
           let failed = false;

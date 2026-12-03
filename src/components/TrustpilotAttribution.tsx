@@ -19,7 +19,7 @@ export function TrustpilotAttribution({
       rel="noopener noreferrer"
       aria-label={`Trustpilot rating: ${ratingText} out of 5 from ${countText} reviews`}
       className={cn(
-        "inline-flex items-center gap-2 whitespace-nowrap text-xs font-semibold transition-opacity hover:opacity-80 sm:text-sm",
+        "inline-flex items-center gap-2 py-2 whitespace-nowrap text-xs font-semibold transition-opacity hover:opacity-80 sm:text-sm",
         onDark ? "text-white" : "text-theme-ink",
         className,
       )}
@@ -46,7 +46,7 @@ export function TrustpilotLink({
       target="_blank"
       rel="noopener noreferrer"
       className={cn(
-        "link-underline inline-flex items-center gap-2 text-sm font-bold transition-opacity hover:opacity-80",
+        "link-underline inline-flex items-center gap-2 py-2 text-sm font-bold transition-opacity hover:opacity-80",
         onDark ? "text-white" : "text-theme-ink",
         className,
       )}
