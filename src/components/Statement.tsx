@@ -5,7 +5,7 @@ import { ArrowRightIcon } from "./icons";
 import { TextLink, cn } from "./ui";
 import { ThemeLogo } from "./ThemeLogo";
 
-type Segment = { text: string; style?: "serif" | "mark" };
+type Segment = { text: string; style?: "serif" | "mark"; /** Start the next segment on a new line. */ breakAfter?: boolean };
 
 /** Header height, so the pinned statement centres in the space below it. */
 const HEADER_PX = 72;
@@ -103,13 +103,13 @@ export function Statement({ segments, children }: { segments: Segment[]; childre
         ref={panelRef}
         className="group-data-pinned/pin:sticky group-data-pinned/pin:top-18 group-data-pinned/pin:flex group-data-pinned/pin:h-[calc(100svh-4.5rem)] group-data-pinned/pin:items-center"
       >
-        <div className="mx-auto max-w-5xl px-5 text-center sm:px-8">
+        <div className="mx-auto max-w-6xl px-5 text-center sm:px-8">
           {" "}
           <ThemeLogo className="mx-auto h-7 w-fit sm:h-8" />
           <p
             ref={ref}
             data-no-reveal
-            className="mt-10 text-[clamp(1.75rem,4.4vw,3.25rem)] leading-[1.16] font-semibold tracking-tight text-theme-ink"
+            className="mt-10 text-[clamp(1.5rem,3.3vw,2.6rem)] leading-[1.25] text-balance font-semibold tracking-tight text-theme-ink"
           >
             {segments.map((seg, s) => {
               const words = seg.text.split(" ");
@@ -129,7 +129,7 @@ export function Statement({ segments, children }: { segments: Segment[]; childre
                     >
                       {spaceInside ? `${word} ` : word}
                     </span>
-                    {spaceAfter && " "}
+                    {last && seg.breakAfter ? <br /> : spaceAfter && " "}
                   </Fragment>
                 );
               });
@@ -146,7 +146,7 @@ export function HomeStatement() {
   return (
     <Statement
       segments={[
-        { text: "We believe bikes are for everyone,", style: "serif" },
+        { text: "We believe bikes are for everyone,", style: "serif", breakAfter: true },
         {
           text: "and paying for them should be simple, fair and affordable. For years, riders trusted us to find their next bike. Now, we compare options from our panel of lenders to find finance that fits",
         },
