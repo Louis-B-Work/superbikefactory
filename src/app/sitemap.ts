@@ -10,7 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/bike-finance/",
     "/calculator/",
     "/bad-credit-finance/",
-    "/guides/",
     "/contact/",
     "/about/",
     "/privacy/",

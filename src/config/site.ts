@@ -19,7 +19,6 @@ export const site = {
     { label: "Bike Finance", href: "/bike-finance" },
     { label: "Calculator", href: "/calculator" },
     { label: "Bad Credit Finance", href: "/bad-credit-finance" },
-    { label: "Guides", href: "/guides" },
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
   ],
@@ -43,6 +42,8 @@ export const site = {
     phone: "[PLACEHOLDER: 0000 000 0000]",
     email: "[PLACEHOLDER: finance@superbikefactory.co.uk]",
     hours: "[PLACEHOLDER: Mon–Fri 9am–6pm, Sat 9am–5pm]",
+    /** Contact form submissions are POSTed here as JSON. While empty, the form just shows its confirmation. [PLACEHOLDER] */
+    formEndpoint: "" as string,
   },
 
   legalLinks: [

@@ -110,7 +110,7 @@ export default function BadCreditFinancePage() {
       </Section>
 
       <EditorialSection
-        title={<>The right bike,<br /><span className="font-serif font-normal italic">a realistic budget.</span></>}
+        title={<>The right bike, <span className="font-serif font-normal italic">a realistic budget.</span></>}
         image="/images/hero-about-cruiser.jpg"
         imageAlt="Black cruiser motorbike with chrome details in warm evening light"
         objectPosition="60% center"
