@@ -113,7 +113,7 @@ export function Statement({ segments, children }: { segments: Segment[]; childre
           >
             {segments.map((seg, s) => {
               const words = seg.text.split(" ");
-              return words.map((word, w) => {
+              const rendered = words.map((word, w) => {
                 const last = w === words.length - 1;
                 // The marker runs across the gaps inside its phrase, so those spaces live inside the span.
                 const spaceInside = seg.style === "mark" && !last;
@@ -133,6 +133,14 @@ export function Statement({ segments, children }: { segments: Segment[]; childre
                   </Fragment>
                 );
               });
+              // The highlighted phrase moves as one unit, so it never leaves a single word alone on the last line.
+              return seg.style === "mark" ? (
+                <span key={s} className="min-[370px]:whitespace-nowrap">
+                  {rendered}
+                </span>
+              ) : (
+                rendered
+              );
             })}
           </p>
           {children && <div className="mt-12">{children}</div>}
