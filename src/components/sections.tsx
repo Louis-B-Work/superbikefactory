@@ -15,7 +15,7 @@ import {
 } from "./icons";
 import { QuoteCta } from "./QuoteCta";
 import { Reveal } from "./Reveal";
-import { TrustpilotAttribution } from "./TrustpilotAttribution";
+import { TrustpilotLink } from "./TrustpilotAttribution";
 import { WhySuperCarousel } from "./WhySuperCarousel";
 import { Container, Highlight, HoverTitle, Section, SectionHeading, cn } from "./ui";
 
@@ -257,7 +257,7 @@ export function Reviews() {
           <p className="mx-auto mt-3 max-w-xl leading-relaxed text-theme-body/70">
             Verified customer feedback is on Trustpilot.
           </p>
-          <TrustpilotAttribution className="mt-5" />
+          <TrustpilotLink className="mt-5" />
         </div>
       </div>
     </Section>
