@@ -46,7 +46,7 @@ export default function BikeFinancePage() {
       </FullBleedHero>
 
       <EditorialSection
-        title={<>Swap admin<br /><span className="font-serif font-normal italic">for acceleration</span></>}
+        title={<>Swap admin <span className="font-serif font-normal italic">for acceleration</span></>}
         image="/images/city-ride.jpg"
         imageAlt="Motorcyclist riding a black sports bike through the city"
         objectPosition="55% center"
