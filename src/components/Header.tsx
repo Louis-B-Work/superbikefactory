@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/config/site";
 import { publicPath } from "@/lib/deployment";
-import { CloseIcon, MenuIcon } from "./icons";
+import { ArrowRightIcon, CloseIcon, MenuIcon } from "./icons";
 import { QuoteCta } from "./QuoteCta";
 import { ThemeLogo } from "./ThemeLogo";
 import { Container, cn } from "./ui";
@@ -127,7 +127,9 @@ export function Header() {
         </nav>
 
         <div className="animate-nav-in hidden [animation-delay:380ms] lg:block">
-          <QuoteCta className="px-5 py-2.5 text-sm" />
+          <QuoteCta className="px-6 py-3 shadow-[0_8px_20px_-8px_rgba(35,38,56,0.35)]">
+            Get a quote <ArrowRightIcon className="h-4 w-4" />
+          </QuoteCta>
         </div>
 
         <button
@@ -165,7 +167,9 @@ export function Header() {
               </Link>
             );
           })}
-          <QuoteCta className="mt-8" onClick={() => setOpen(false)} />
+          <QuoteCta className="mt-8 shadow-[0_8px_20px_-8px_rgba(35,38,56,0.35)]" onClick={() => setOpen(false)}>
+            Get a quote <ArrowRightIcon className="h-4 w-4" />
+          </QuoteCta>
         </Container>
       </div>
     </header>
