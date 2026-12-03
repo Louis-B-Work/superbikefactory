@@ -67,7 +67,7 @@ export default function AboutPage() {
 
       <EditorialSection
         id="our-story"
-        title={<>Built by bikers,<br /><span className="font-serif font-normal italic">still here for bikers.</span></>}
+        title={<>Built by bikers, <span className="font-serif font-normal italic">still here for bikers.</span></>}
         image="/images/city-ride.jpg"
         imageAlt="Rider travelling through the city on a black motorbike"
         objectPosition="55% center"
