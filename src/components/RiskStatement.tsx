@@ -23,7 +23,7 @@ export function RiskStatement({
   return (
     <p
       className={cn(
-        "text-xs leading-relaxed",
+        variant === "short" ? "text-[15px] leading-snug font-bold" : "text-xs leading-relaxed",
         onDark ? "text-white/90 [text-shadow:0_1px_8px_rgb(0_0_0/0.6)]" : "text-theme-muted-60",
         variant === "full" && "mx-auto max-w-3xl text-center",
         className,
@@ -31,7 +31,9 @@ export function RiskStatement({
     >
       {variant === "short" ? (
         <>
-          {riskStatement.short} {brokerLine}
+          {riskStatement.short}
+          <br />
+          <NoSplitName text={brokerLine} />
         </>
       ) : (
         <>
@@ -39,5 +41,19 @@ export function RiskStatement({
         </>
       )}
     </p>
+  );
+}
+
+/** Keeps the company name on one line so it never wraps across two. */
+function NoSplitName({ text }: { text: string }) {
+  const name = site.compliance.companyName;
+  const i = text.indexOf(name);
+  if (i === -1) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, i)}
+      <span className="whitespace-nowrap">{name}</span>
+      {text.slice(i + name.length)}
+    </>
   );
 }

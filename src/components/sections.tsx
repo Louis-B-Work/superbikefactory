@@ -149,7 +149,7 @@ export function FullBleedHero({
           {riskStatement && (
             <RiskStatement
               onDark
-              className={cn("animate-hero-in mt-5 max-w-md [animation-delay:640ms]", centred && "mx-auto")}
+              className={cn("animate-hero-in mt-5 max-w-3xl [animation-delay:640ms]", centred && "mx-auto")}
             />
           )}
         </div>
@@ -352,7 +352,7 @@ export function CtaBand({
           <QuoteCta className="mt-9">
             {site.primaryCta.label} <ArrowRightIcon className="h-4 w-4" />
           </QuoteCta>
-          <RiskStatement onDark className="mt-4 max-w-md" />
+          <RiskStatement onDark className="mt-4 max-w-3xl" />
         </div>
       </Container>
     </section>
