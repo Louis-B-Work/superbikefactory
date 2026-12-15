@@ -98,7 +98,7 @@ export const site = {
 
   calculator: {
     /** Illustrative APR used by the on-site calculator. [PLACEHOLDER] */
-    illustrativeApr: 14.9,
+    illustrativeApr: 19.5,
     minPrice: 1500,
     maxPrice: 30000,
     /** Amount each +/- button press moves the price by. */
@@ -112,7 +112,7 @@ export const site = {
     /**
      * Illustrative APR for the bad credit page calculator. Specialist lenders usually charge more. [PLACEHOLDER]
      */
-    badCreditIllustrativeApr: 29.9,
+    badCreditIllustrativeApr: 19.5,
   },
 } as const;
 

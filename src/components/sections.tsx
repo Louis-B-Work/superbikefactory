@@ -307,6 +307,12 @@ export function FaqSection({
               </a>
               <p className="mt-1 text-sm text-theme-muted-55">{site.contact.hoursSummary}</p>
             </div>
+            <p className="mt-8 max-w-md text-sm leading-relaxed text-theme-muted-60">
+              We look to find the best rate from our panel of lenders and will offer you the best deal that
+              you&apos;re eligible for. We will be paid a commission for providing our services and this commission may
+              be a fixed amount or a percentage of the amount borrowed. The interest rate you pay is directly linked to
+              the amount you are borrowing and your individual credit status.
+            </p>
           </div>
         </div>
         <div className="lg:col-span-7 xl:col-span-8">

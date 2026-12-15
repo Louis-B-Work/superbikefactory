@@ -278,7 +278,7 @@ export function FinanceCalculator({
                     ["Amount borrowed", formatGBP(borrow)],
                     ["Total interest", formatGBP(result.totalInterest)],
                     ["Total payable", formatGBP(result.totalPayable + safeDeposit)],
-                    ["Illustrative APR", `${apr}%`],
+                    ["Representative APR", `${apr}%`],
                   ].map(([k, v]) => (
                     <div key={k} className="flex justify-between gap-4">
                       <dt className="text-theme-muted-60">{k}</dt>

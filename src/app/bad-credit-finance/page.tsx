@@ -103,8 +103,7 @@ export default function BadCreditFinancePage() {
         <div className="mx-auto max-w-5xl">
           <FinanceCalculator apr={site.calculator.badCreditIllustrativeApr} editableAmounts />
           <p className="mt-5 text-center text-sm leading-relaxed text-theme-muted-60">
-            Rates for applicants with credit problems can be higher. This estimate uses our placeholder
-            illustrative APR, not a lender offer or a rate based on your credit profile. The calculator leaves
+            Rates for applicants with credit problems can be higher. This estimate uses the representative APR, not a lender offer or a rate based on your credit profile. The calculator leaves
             at least £1,000 to borrow; this is a tool limit, not a statement of lender eligibility.
           </p>
         </div>

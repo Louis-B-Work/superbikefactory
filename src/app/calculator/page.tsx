@@ -53,8 +53,8 @@ export default function CalculatorPage() {
             </p>
             <p>
               Enter the amount you want to borrow and how long you want to pay it back. Using these details, the
-              calculator will estimate a monthly payment amount based on illustrative APR ranges and your credit
-              score.
+              calculator will estimate a monthly payment amount based on the representative APR. Move the bike
+              price, deposit and term to see how each changes the cost.
             </p>
             <p>
               These rates are examples only and aren&apos;t guaranteed. Your actual interest rate, monthly payment and

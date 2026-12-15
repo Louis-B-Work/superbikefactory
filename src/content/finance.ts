@@ -107,8 +107,8 @@ export interface Step {
 
 export const steps: Step[] = [
   {
-    title: "Get approved",
-    body: "Answer a few quick questions online to get your personalised motorbike finance decision in minutes.",
+    title: "Get Approved",
+    body: "Answer a few quick questions to get your personalised motorbike finance decision and approval in principle in minutes.",
   },
   {
     title: "Choose your bike",

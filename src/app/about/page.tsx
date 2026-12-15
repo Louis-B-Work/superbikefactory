@@ -83,6 +83,10 @@ export default function AboutPage() {
           is just as important.
         </p>
         <p>
+          The SuperBike Factory name is now used by Car Finance 247 Limited, a credit broker and is not connected with
+          the former company or responsible for its obligations.
+        </p>
+        <p>
           While we no longer sell bikes, we provide access to a panel of lenders to find an agreement that suits your
           budget so you can get back in the saddle as soon as possible.
         </p>
