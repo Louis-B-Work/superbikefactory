@@ -32,6 +32,7 @@ export function FullBleedHero({
   align = "left",
   points,
   riskStatement = false,
+  creditStatus = false,
   children,
 }: {
   title: ReactNode;
@@ -50,6 +51,8 @@ export function FullBleedHero({
   points?: string[];
   /** Show the risk wording under the buttons. Set on any hero that has a quote button. */
   riskStatement?: boolean;
+  /** Also show "Credit is subject to status." under the risk wording. */
+  creditStatus?: boolean;
   children?: ReactNode;
 }) {
   const centred = align === "center";
@@ -149,6 +152,7 @@ export function FullBleedHero({
           {riskStatement && (
             <RiskStatement
               onDark
+              showStatus={creditStatus}
               className={cn("animate-hero-in mt-5 max-w-3xl [animation-delay:640ms]", centred && "mx-auto")}
             />
           )}

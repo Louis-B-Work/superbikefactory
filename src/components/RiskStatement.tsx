@@ -11,10 +11,13 @@ import { cn } from "./ui";
 export function RiskStatement({
   variant = "short",
   onDark = false,
+  showStatus = false,
   className,
 }: {
   variant?: "short" | "full";
   onDark?: boolean;
+  /** Adds "Credit is subject to status." under the broker line (short variant). */
+  showStatus?: boolean;
   className?: string;
 }) {
   const { riskStatement } = site.compliance;
@@ -34,10 +37,16 @@ export function RiskStatement({
           {riskStatement.short}
           <br />
           <NoSplitName text={brokerLine} />
+          {showStatus && (
+            <>
+              <br />
+              {riskStatement.status}
+            </>
+          )}
         </>
       ) : (
         <>
-          {riskStatement.representativeExample} {brokerLine}
+          {riskStatement.representativeExample}
         </>
       )}
     </p>

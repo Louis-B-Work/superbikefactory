@@ -16,9 +16,9 @@ export const site = {
 
   // Home is reached via the logo, so it isn't listed here.
   nav: [
-    { label: "Bike Finance", href: "/bike-finance" },
-    { label: "Calculator", href: "/calculator" },
-    { label: "Bad Credit Finance", href: "/bad-credit-finance" },
+    { label: "Motorbike Finance", href: "/bike-finance" },
+    { label: "Finance Calculator", href: "/calculator" },
+    { label: "Bad Credit Motorbike Finance", href: "/bad-credit-finance" },
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
   ],
@@ -79,6 +79,7 @@ export const site = {
      */
     riskStatement: {
       short: "Representative 19.5% APR.",
+      status: "Credit is subject to status.",
       brokerLine: "SuperBike Factory is a trading name of Car Finance 247 Limited, a credit broker, not a lender.",
       representativeExample:
         "Rates from 8.9% APR. Representative Example: Borrow £12,000 over 5 years with a £0 deposit. Representative 19.5% APR fixed rate. Monthly payment: £304.38. Option to purchase fee £10 payable. Total cost of credit: £6,272.80. Total amount repayable: £18,272.80.",

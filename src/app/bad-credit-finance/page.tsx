@@ -39,6 +39,7 @@ export default function BadCreditFinancePage() {
         imageAlt="Rider's view over the handlebars of a motorbike on a tree-lined country road"
         objectPosition="center 65%"
         riskStatement
+        creditStatus
       >
         <QuoteCta>
           Check my eligibility <ArrowRightIcon className="h-4 w-4" />

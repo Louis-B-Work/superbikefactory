@@ -98,8 +98,8 @@ export function Header() {
           <ThemeLogo className="h-6 sm:h-7" preload />
         </Link>
 
-        <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-4 lg:gap-6 xl:gap-10">
+        <nav aria-label="Main" className="hidden min-[1100px]:block">
+          <ul className="flex items-center gap-4 min-[1100px]:gap-5 xl:gap-8 2xl:gap-10">
             {site.nav.map((item, i) => {
               const active = pathname === item.href;
               return (
@@ -108,7 +108,7 @@ export function Header() {
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "link-underline py-1 text-sm font-semibold transition-colors duration-300",
+                      "link-underline py-1 text-sm font-semibold whitespace-nowrap transition-colors duration-300",
                       overHero
                         ? active
                           ? "text-white"
@@ -126,7 +126,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="animate-nav-in hidden [animation-delay:380ms] lg:block">
+        <div className="animate-nav-in hidden [animation-delay:380ms] min-[1100px]:block">
           <QuoteCta className="px-6 py-3 shadow-[0_8px_20px_-8px_rgba(35,38,56,0.35)]">
             Get a quote <ArrowRightIcon className="h-4 w-4" />
           </QuoteCta>
@@ -135,7 +135,7 @@ export function Header() {
         <button
           type="button"
           className={cn(
-            "animate-nav-in -mr-2 inline-flex items-center justify-center rounded-md p-2 transition-colors [animation-delay:120ms] lg:hidden",
+            "animate-nav-in -mr-2 inline-flex items-center justify-center rounded-md p-2 transition-colors [animation-delay:120ms] min-[1100px]:hidden",
             overHero ? "text-white" : "text-theme-ink",
           )}
           aria-expanded={open}
@@ -147,7 +147,7 @@ export function Header() {
         </button>
       </Container>
 
-      <div id="mobile-menu" hidden={!open} className="fixed inset-x-0 top-18 bottom-0 bg-theme-surface lg:hidden">
+      <div id="mobile-menu" hidden={!open} className="fixed inset-x-0 top-18 bottom-0 bg-theme-surface min-[1100px]:hidden">
         <Container className="flex flex-col py-6">
           {site.nav.map((item) => {
             const active = pathname === item.href;
